@@ -1,0 +1,87 @@
+# =========================
+# DICTIONARY LEARNING SYSTEM
+# =========================
+
+student = {
+    "name": "Ana",
+    "age": 20,
+    "course": "IT"
+}
+
+car = {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2020
+}
+
+phonebook = {
+    "Alice": "555-0101",
+    "Bob": "555-0202",
+    "Charlie": "555-0303"
+}
+
+
+# =========================
+# MENU SYSTEM
+# =========================
+
+while True:
+    print("\n===== DICTIONARY SYSTEM MENU =====")
+    print("1. Fill in the Blanks (Student Name)")
+    print("2. Add and Update Student Info")
+    print("3. Loop Through Car Dictionary")
+    print("4. Mini Phonebook Search")
+    print("5. Exit")
+
+    choice = input("Enter your choice: ")
+
+    # -------------------------
+    # Activity 1
+    # -------------------------
+    if choice == "1":
+        print("\n--- Activity 1: Fill in the Blanks ---")
+        print("Student name is:", student["name"])
+
+    # -------------------------
+    # Activity 2
+    # -------------------------
+    elif choice == "2":
+        print("\n--- Activity 2: Add and Update ---")
+
+        student["grade"] = 95
+        student["age"] = 21
+
+        print("Updated Student Dictionary:")
+        print(student)
+
+    # -------------------------
+    # Activity 3
+    # -------------------------
+    elif choice == "3":
+        print("\n--- Activity 3: Loop Through Dictionary ---")
+
+        for key, value in car.items():
+            print(f"{key} : {value}")
+
+    # -------------------------
+    # Activity 4
+    # -------------------------
+    elif choice == "4":
+        print("\n--- Activity 4: Mini Phonebook ---")
+
+        name_search = input("Enter a name to look up: ")
+
+        if name_search in phonebook:
+            print(f"The number for {name_search} is: {phonebook[name_search]}")
+        else:
+            print("Name not found in phonebook.")
+
+    # -------------------------
+    # EXIT
+    # -------------------------
+    elif choice == "5":
+        print("Exiting system... Goodbye!")
+        break
+
+    else:
+        print("Invalid choice. Please try again.")
